@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pizza Hub 🍕</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🍕 Pizza Hub</h1>
+<p>Fast & Fresh Delivery</p>
+</header>
+
+<h2>Menu</h2>
+
+<div class="menu">
+
+<div class="card">🍕<h3>Margherita</h3><p>₹200</p><button onclick="addToCart('Margherita',200)">Add</button></div>
+<div class="card">🧀<h3>Cheese Burst</h3><p>₹250</p><button onclick="addToCart('Cheese Burst',250)">Add</button></div>
+<div class="card">🍅<h3>Farmhouse</h3><p>₹300</p><button onclick="addToCart('Farmhouse',300)">Add</button></div>
+<div class="card">🍖<h3>Pepperoni</h3><p>₹350</p><button onclick="addToCart('Pepperoni',350)">Add</button></div>
+<div class="card">🥦<h3>Veggie Delight</h3><p>₹280</p><button onclick="addToCart('Veggie Delight',280)">Add</button></div>
+<div class="card">🧈<h3>Paneer Tikka</h3><p>₹320</p><button onclick="addToCart('Paneer Tikka',320)">Add</button></div>
+<div class="card">🔥<h3>BBQ Chicken</h3><p>₹380</p><button onclick="addToCart('BBQ Chicken',380)">Add</button></div>
+<div class="card">🍄<h3>Mushroom</h3><p>₹260</p><button onclick="addToCart('Mushroom',260)">Add</button></div>
+<div class="card">🌽<h3>Corn Pizza</h3><p>₹240</p><button onclick="addToCart('Corn Pizza',240)">Add</button></div>
+<div class="card">🧅<h3>Onion Pizza</h3><p>₹220</p><button onclick="addToCart('Onion Pizza',220)">Add</button></div>
+<div class="card">🌶️<h3>Capsicum</h3><p>₹230</p><button onclick="addToCart('Capsicum',230)">Add</button></div>
+<div class="card">🇮🇹<h3>Italian Special</h3><p>₹400</p><button onclick="addToCart('Italian Special',400)">Add</button></div>
+<div class="card">🔥<h3>Spicy Treat</h3><p>₹310</p><button onclick="addToCart('Spicy Treat',310)">Add</button></div>
+<div class="card">🧀<h3>Double Cheese</h3><p>₹330</p><button onclick="addToCart('Double Cheese',330)">Add</button></div>
+<div class="card">🥖<h3>Thin Crust</h3><p>₹290</p><button onclick="addToCart('Thin Crust',290)">Add</button></div>
+
+</div>
+
+<h2>Your Cart 🛒</h2>
+<ul id="cart"></ul>
+<h3>Total: ₹<span id="total">0</span></h3>
+
+<button onclick="placeOrder()">Place Order</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
